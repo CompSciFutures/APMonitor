@@ -231,7 +231,6 @@ sophisticated that's less focused on realtime programming or elegant simplicity,
 alternatives.
 
 # Relevance to the 12 Pillars of Information Security
-
 NB: This tool is useful for implementing the second &amp; third pillars (Availability &amp; System Integrity)
 from the 12 Pillars of Information Security (see <a href="https://doi.org/10.13140/RG.2.2.12609.84321">ResearchGate mini-paper DOI: 10.13140/RG.2.2.12609.84321</a>), for Necessary, Sufficient & Complete Security:
 
@@ -582,6 +581,14 @@ All locks can be picked, and all high security registered key systems can have a
 or anyone persuasive enough (read: vendor backdoors & gun/$$$ respectively) to get a locksmith to make spare key.
 I've seen it happen to server rooms several times over the years.
 
+> [!BACKDOOR WARNING]
+> **Chinese pin locks have backdoors**<br/>
+> This solution is only good for 3 months, as scanning can be used to find a backdoor in them.
+> To overcome this problem, constantly upgrade/update your pin lock with the latest digital lock that is going around on eBay.
+> If you have a door that is not custom and can easily be replaced each time you need to make a new cutout for a lock, this is a viable option for you.
+> If not see the next section on "International Regulated Industry Locks"
+
+
 To get around the problem, we combine normal physical locks with <a href="https://www.ebay.com/sch/159907/i.html?_nkw=electronic+pin+door+lock&_salic=45&LH_LocatedIn=1&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339147142&customid=&toolid=10001&mkevt=1">Chinese made electronic pin locks from eBay</a>,
 but they all suffer the same issue of being circumventable using a credit card or knife, as this video demonstrates how easy it is:
 
@@ -607,6 +614,10 @@ the lock as much as is practically possible. My first few attempts at this were 
 the trick that really does make this solution work.
 
 If I encounter a failure again, I'm going to do a round cutout in the plate for the doorknob itself. Do let me know how you go with this solution. 
+
+## International Regulated Indistry Locks & using registered key systems
+
+TODO
 
 ## Using a span port + tcpdump to analyse IOT traffic for security devices
 

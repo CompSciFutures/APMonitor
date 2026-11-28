@@ -12,6 +12,7 @@ Thread safe, reentrant, modifiable.
 # Release 1.4.3 (19-Nov-26)  Doc Updates
 - Added notes about changing to router and switch
 - Added link to 12 pillars paper
+- Added note about digital pin locks expiring after 3 months
 
 # Release 1.4.2 (03-Oct-26): Router Stats
 - Refactored _walk_arp to apply once-and-only-once
