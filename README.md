@@ -619,9 +619,21 @@ If I encounter a failure again, I'm going to do a round cutout in the plate for 
 
 TODO
 
+<img src="physical-security/tamper-seal-1.jpeg" width="500"><br /><br />
+
+<img src="physical-security/tamper-seal-2.jpeg" width="500"><br /><br />
+
 ## International Regulated Industry Locks & using registered key systems
 
 TODO
+
+Brief for international locksmith key manufacturer:
+
+<img src="physical-security/brief-for-locksmith-manufacturer.png" width="500"><br/><br/>
+
+Brief for local locksmith installer:
+
+<img src="physical-security/brief-for-locksmith-installer.png" width="500"><br/><br/>
 
 ## Using a span port + tcpdump to analyse IOT traffic for security devices
 
