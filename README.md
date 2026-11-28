@@ -615,7 +615,11 @@ the trick that really does make this solution work.
 
 If I encounter a failure again, I'm going to do a round cutout in the plate for the doorknob itself. Do let me know how you go with this solution. 
 
-## International Regulated Indistry Locks & using registered key systems
+## Tamper sealing doors
+
+TODO
+
+## International Regulated Industry Locks & using registered key systems
 
 TODO
 
