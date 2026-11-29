@@ -109,7 +109,7 @@ If I encounter a failure again, I'm going to do a round cutout in the plate for 
 
 ## Tamper sealing doors
 
-A very effective but highly difficult security measure is to tamper seal your entry door and to lock down all other ingress & egress points.
+A highly effective but very difficult security measure is to tamper seal your entry door and to lock down all other ingress & egress points.
 
 Before using this technique, make sure all other access points other than the one door are closed and LOCKED from the inside such that one can't exit (or enter) without unlocking a lock. This ensures that any intruders or evil maids accessing the building can't get out without leaving one egress point unlocked (important information to know!)
 
@@ -123,8 +123,8 @@ This is a seal fitted on a door with the plastic tab broken off to detect duplic
 
 To make this work you will need to drill a hole in your door frame so you can:
 - thread the seal around your inside door handle, then
-- through the door frame and the striker plate,
-- before closing the door and sealing on the outside door handle side.
+- through the door frame and the striker plate, before
+- closing the door and sealing on the outside door handle side.
 
 Here is an illustration of the hole you need to drill:
 
