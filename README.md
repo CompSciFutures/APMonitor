@@ -617,21 +617,25 @@ If I encounter a failure again, I'm going to do a round cutout in the plate for 
 
 ## Tamper sealing doors
 
-TODO
+A very effective but highly difficult security measure is to tamper seal your entry door and to lock down all other ingress & egress points.
 
-A tamper seal (tkae a photo of the serial number before fully fitting):
+Before using this technique, make sure all other access points other than the one door are closed and LOCKED from the inside such that one can't exit (or enter) without unlocking a lock. This ensures that any intruders or evil maids accessing the building can't get out without leaving one egress point unlocked (important information).
+
+Here is a a tamper seal (take a photo of the serial number before fully fitting) being fitted to a door:
 
 <img src="physical-security/tamper-seal-1.jpeg" width="500"><br /><br />
 
-A seal fitted on a door with the plastic tab broken off to detect duplicates (take another two photos of the seal in this state):
+This is a seal fitted on a door with the plastic tab broken off to detect duplicates (take another two photos of the seal in this state):
 
 <img src="physical-security/tamper-seal-2.jpeg" width="500"><br /><br />
 
-To make this work you will need to drill a hole in your door frame so you can thread the seal through the door frame and the striker plate:
+To make this work you will need to drill a hole in your door frame so you can thread the seal around your inside door handle then through the door frame and the striker plate before closing the door and sealing on the outside door handle side:
 
 <img src="physical-security/tamper-seal-illustration.jpeg" width="500"><br/><br/>
 
-Tamper seals are available from <a href="">Tamper Evident</a>
+With this technique, once your entrance door is sealed, you can rest assured you will know for sure if anyone has been inside while you are away. This is important because CCTV and Remote Monitored Alarms now have vendor backdoors.
+
+Tamper seals are available from <a href="https://www.tamperevident.com.au/">Tamper Evident</a>.
 
 ## International Regulated Industry Locks & using registered key systems
 
