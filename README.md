@@ -639,15 +639,19 @@ Tamper seals are available from <a href="https://www.tamperevident.com.au/">Tamp
 
 ## International Regulated Industry Locks & using registered key systems
 
-TODO
+If you are in a situation where the possibility of police, organised crime, locksmiths and alarm installers being in-cahoots is a real possibility, then registered key systems such as EVVA, BILOCK, Abloy, DormaKaba or SecurityEdge require a carefully orchestrated "special installation" I refer to as "International Regulated Industry Locks".
 
-Brief for international locksmith key manufacturer:
+First brief an INTERNATIONAL or inter-state key manufacturer (depending on your risk preferences). This is what a brief for international locksmith key manufacturer:
 
 <img src="physical-security/brief-for-locksmith-manufacturer.png" width="500"><br/><br/>
 
-Brief for local locksmith installer:
+Include front, back and side views of each lock to be converted.
+
+Next, take delivery of the locks & keys (conformant to the chosen registered key system), then contact a local corporate locksmith to install the internationally procured locks. This is what a brief for a local locksmith installer looks like:
 
 <img src="physical-security/brief-for-locksmith-installer.png" width="500"><br/><br/>
+
+Once installed, local locksmiths can't compromise your security with a simple greasing of palms in return for cutting a separate additional key you didn't authorise.
 
 ## Using a span port + tcpdump to analyse IOT traffic for security devices
 
