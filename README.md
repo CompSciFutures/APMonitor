@@ -619,9 +619,19 @@ If I encounter a failure again, I'm going to do a round cutout in the plate for 
 
 TODO
 
+A tamper seal (tkae a photo of the serial number before fully fitting):
+
 <img src="physical-security/tamper-seal-1.jpeg" width="500"><br /><br />
 
+A seal fitted on a door with the plastic tab broken off to detect duplicates (take another two photos of the seal in this state):
+
 <img src="physical-security/tamper-seal-2.jpeg" width="500"><br /><br />
+
+To make this work you will need to drill a hole in your door frame so you can thread the seal through the door frame and the striker plate:
+
+<img src="physical-security/tamper-seal-illustration.jpeg" width="500"><br/><br/>
+
+Tamper seals are available from <a href="">Tamper Evident</a>
 
 ## International Regulated Industry Locks & using registered key systems
 

@@ -14,6 +14,7 @@ Thread safe, reentrant, modifiable.
 - Added link to 12 pillars paper
 - Added note about digital pin locks expiring after 3 months
 - Added artwork for tamper sealing doors & International Regulated Industry Locks
+- Added illustration for threading door tamper seal though door frame
 
 # Release 1.4.2 (03-Oct-26): Router Stats
 - Refactored _walk_arp to apply once-and-only-once
