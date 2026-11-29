@@ -109,7 +109,7 @@ Support email: hello@enertium.org<br />
 > - APMonitor sends a one-shot "Config file changed" notification (with a diff) the first time it sees your edited config file.
 
 > To get started with "Physical Cyber Defence" jump to the tips section 
-> "<a href="#recommended-configurations-for-addressing-the-first-pillar-physical-security">Recommended configurations for addressing the first pillar: Physical Security</a>"
+> "<a href="PHYSICAL-SECURITY.md">Recommended configurations for addressing the first pillar: Physical Security</a>"
 > 
 
 To run APMonitor with a configuration file and auto-derived statefile under `/var/tmp/APMonitor/`:
