@@ -629,7 +629,12 @@ This is a seal fitted on a door with the plastic tab broken off to detect duplic
 
 <img src="physical-security/tamper-seal-2.jpeg" width="500"><br /><br />
 
-To make this work you will need to drill a hole in your door frame so you can thread the seal around your inside door handle then through the door frame and the striker plate before closing the door and sealing on the outside door handle side:
+To make this work you will need to drill a hole in your door frame so you can:
+- thread the seal around your inside door handle, then
+- through the door frame and the striker plate,
+- before closing the door and sealing on the outside door handle side.
+
+Here is an illustration of the hole you need to drill:
 
 <img src="physical-security/tamper-seal-illustration.jpeg" width="500"><br/><br/>
 
@@ -641,11 +646,11 @@ Tamper seals are available from <a href="https://www.tamperevident.com.au/">Tamp
 
 If you are in a situation where the possibility of police, organised crime, locksmiths and alarm installers being in-cahoots is a real possibility, then registered key systems such as EVVA, BILOCK, Abloy, DormaKaba or SecurityEdge require a carefully orchestrated "special installation" I refer to as "International Regulated Industry Locks".
 
-First brief an INTERNATIONAL or inter-state key manufacturer (depending on your risk preferences). This is what a brief for international locksmith key manufacturer:
+First brief an INTERNATIONAL or inter-state key manufacturer (depending on your risk preferences). This is what a brief for international locksmith key manufacturer looks like:
 
 <img src="physical-security/brief-for-locksmith-manufacturer.png" width="500"><br/><br/>
 
-Include front, back and side views of each lock to be converted.
+Include photos of front, back and side views of each lock to be converted.
 
 Next, take delivery of the locks & keys (conformant to the chosen registered key system), then contact a local corporate locksmith to install the internationally procured locks. This is what a brief for a local locksmith installer looks like:
 
