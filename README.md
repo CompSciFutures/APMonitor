@@ -619,7 +619,7 @@ If I encounter a failure again, I'm going to do a round cutout in the plate for 
 
 A very effective but highly difficult security measure is to tamper seal your entry door and to lock down all other ingress & egress points.
 
-Before using this technique, make sure all other access points other than the one door are closed and LOCKED from the inside such that one can't exit (or enter) without unlocking a lock. This ensures that any intruders or evil maids accessing the building can't get out without leaving one egress point unlocked (important information).
+Before using this technique, make sure all other access points other than the one door are closed and LOCKED from the inside such that one can't exit (or enter) without unlocking a lock. This ensures that any intruders or evil maids accessing the building can't get out without leaving one egress point unlocked (important information to know!)
 
 Here is a a tamper seal (take a photo of the serial number before fully fitting) being fitted to a door:
 
