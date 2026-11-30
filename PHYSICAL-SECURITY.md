@@ -507,6 +507,10 @@ The important bits are as follows:
 
 For more information refer to my <a href="https://x.com/CompSciFutures/status/2047584011485421897?s=20">post on X</a>.
 
+Note, if you are being targeted by a Fusion Center (aka Cyber Torture Black Site), then the following definition of No-Touch Cyber Torture from the UN will be relevant to you as you may experience some or all of these harassment techniques:
+
+“<a href="https://www.ohchr.org/sites/default/files/Documents/Issues/Torture/Call/Individuals/Harrassmenttechniques.pdf">UN No Touch Cyber Torture Definition.</a>” UN OHCHR Cyber Torture Forum RFP, United Nations, 2021, <a href="https://www.ohchr.org/sites/default/files/Documents/Issues/Torture/Call/Individuals/Harrassmenttechniques.pdf">https://www.ohchr.org/sites/default/files/Documents/Issues/Torture/Call/Individuals/Harrassmenttechniques.pdf</a>.
+
 ## Remote keystroke logging in Windows 11
 
 Consider this:
