@@ -2,7 +2,7 @@
 
 <a href="https://github.com/CompSciFutures/APMonitor/">APMonitor</a> is useful for implementing the second &amp; third pillars (Availability &amp; System Integrity)
 from the 12 Pillars of Information Security (see <a href="https://doi.org/10.13140/RG.2.2.12609.84321">ResearchGate mini-paper DOI: 10.13140/RG.2.2.12609.84321</a>), for Necessary, Sufficient & Complete Security. 
-This document addresses the first pillar - Physical Security. 
+This document addresses the first pillar - Physical Security. I like to refer to this as "Physical Cyber Security" (as opposed to Digital Cyber Security).
 
 <img src="images/The-Pillars-of-Information-Security.png" width="500" />
 
@@ -136,7 +136,13 @@ Tamper seals are available from <a href="https://www.tamperevident.com.au/">Tamp
 
 ## International Regulated Industry Locks & using registered key systems
 
-If you are in a situation where the possibility of police, organised crime, locksmiths and alarm installers being in-cahoots is a real possibility, then registered key systems such as EVVA, BILOCK, Abloy, DormaKaba or SecurityEdge require a carefully orchestrated "special installation" I refer to as "International Regulated Industry Locks".
+If you are in a situation where the possibility of police, organised crime, locksmiths and alarm installers being in-cahoots is a real possibility, then registered key systems such as 
+<a href="https://www.evva.com/int-en/">EVVA</a>, 
+<a href="https://en.wikipedia.org/wiki/BiLock">BILOCK</a>, 
+<a href="https://www.abloy.com/global/en-sg/our-products/abloy-key-systems">Abloy</a>, 
+<a href="https://www.dormakaba.com/au-en/offering/products/mechanical-key-systems">DormaKaba</a> or 
+SecurityEdge (new kids in town - unreviewed/properly field tested as yet)
+require a carefully orchestrated "special installation" I refer to as "International Regulated Industry Locks".
 
 First brief an INTERNATIONAL or inter-state key manufacturer (depending on your risk preferences). This is what a brief for international locksmith key manufacturer looks like:
 
