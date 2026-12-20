@@ -529,7 +529,10 @@ To stop this from happening, download and install "Yubico Login for Windows 10/1
 
 For Linux, use libpam-u2f from here:
 
-<a href="https://support.yubico.com/s/article/Ubuntu-Linux-login-guide-U2F">Ubuntu Linux login guide (U2F)</a><br>
+<a href="https://support.yubico.com/s/article/Ubuntu-Linux-login-guide-U2F">Ubuntu Linux login guide (U2F)</a>
+(Note that Linux uses the blue FIDO U2F keys)
+<br>
+
 
 <br>
 
