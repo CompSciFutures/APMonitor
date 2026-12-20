@@ -517,6 +517,29 @@ Note, if you are being targeted by a Fusion Center (aka Cyber Torture Black Site
 
 “<a href="https://www.ohchr.org/sites/default/files/Documents/Issues/Torture/Call/Individuals/Harrassmenttechniques.pdf">UN No Touch Cyber Torture Definition.</a>” UN OHCHR Cyber Torture Forum RFP, United Nations, 2021, <a href="https://www.ohchr.org/sites/default/files/Documents/Issues/Torture/Call/Individuals/Harrassmenttechniques.pdf">https://www.ohchr.org/sites/default/files/Documents/Issues/Torture/Call/Individuals/Harrassmenttechniques.pdf</a>.
 
+
+## Stopping "Evil Maid" USB Unlock Key in Windows Hello
+
+Local law enforcement DOES HAVE USB keys that when plugged into a Windows computer will bypass the Windows Hello login screen, and does sell them to organised crime & police informants for very small sums of money.
+These are a constant problem in computer science labs the world over. I do wish Microsoft would stop log-modification when these things are used.
+
+To stop this from happening, download and install "Yubico Login for Windows 10/11" from here:
+
+<a href="https://www.yubico.com/products/computer-login-tools/">https://www.yubico.com/products/computer-login-tools/</a><br><br>
+
+You will need to:
+
+- Purchase a <a href="https://www.yubico.com/au/product/yubikey-5-series/yubikey-5-nfc/">BLACK YubiKey 5 series USB key</a>.
+
+- Enroll the key using the Yubico Login tools on both your user account and administrator account.
+
+- Put the Yubikey 5 series key into the USB port BEFORE logging in or unlocking your screen saver each time.
+
+This is what the YubiKey 5 series looks like - it is not a standard blue TOTP/HOTP key:
+
+<img src="physical-security/yubikey5anfc-hero.webp" width="500" /><br>
+
+
 ## Remote keystroke logging in Windows 11
 
 Consider this:
