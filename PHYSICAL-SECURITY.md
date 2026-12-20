@@ -525,17 +525,23 @@ These are a constant problem in computer science labs the world over. I do wish 
 
 To stop this from happening, download and install "Yubico Login for Windows 10/11" from here:
 
-<a href="https://www.yubico.com/products/computer-login-tools/">https://www.yubico.com/products/computer-login-tools/</a><br><br>
+<a href="https://www.yubico.com/products/computer-login-tools/">https://www.yubico.com/products/computer-login-tools/</a><br>
+
+For Linux, use libpam-u2f from here:
+
+<a href="https://support.yubico.com/s/article/Ubuntu-Linux-login-guide-U2F">Ubuntu Linux login guide (U2F)</a><br>
+
+<br>
 
 You will need to:
 
 - Purchase a <a href="https://www.yubico.com/au/product/yubikey-5-series/yubikey-5-nfc/">BLACK YubiKey 5 series USB key</a>.
 
-- Enroll the key using the Yubico Login tools on both your user account and administrator account.
+- Enroll the key using the Yubico Login tools on both your user account and administrator/root account.
 
 - Put the Yubikey 5 series key into the USB port BEFORE logging in or unlocking your screen saver each time.
 
-This is what the YubiKey 5 series looks like - it is not a standard blue TOTP/HOTP key:
+This is what the YubiKey 5 series looks like - it is quite different to the standard blue FIDO U2F keys:
 
 <img src="physical-security/yubikey5anfc-hero.webp" width="500" /><br>
 
