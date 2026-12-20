@@ -535,7 +535,7 @@ For Linux, use libpam-u2f from here:
 
 You will need to:
 
-- Purchase a <a href="https://www.yubico.com/au/product/yubikey-5-series/yubikey-5-nfc/">BLACK YubiKey 5 series USB key</a>.
+- Purchase a <a href="https://www.yubico.com/au/product/yubikey-5-series/yubikey-5-nfc/">BLACK YubiKey 5 series USB key</a> (I recommend purchasing two - a primary key and a backup key you keep in the safe).
 
 - Enroll the key using the Yubico Login tools on both your user account and administrator/root account.
 
